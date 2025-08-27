@@ -16,3 +16,7 @@ export default function Alert(props) {
       </div>
    )
 }
+
+/* <div class="alert alert-success" role="alert">
+  A simple success alert—check it out!
+</div> */
